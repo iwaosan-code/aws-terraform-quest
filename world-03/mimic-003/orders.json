@@ -1,0 +1,59 @@
+{
+  "aws-quest-dev-orders": [
+    {
+      "PutRequest": {
+        "Item": {
+          "order_id": {"S": "ORD-001"},
+          "customer_id": {"S": "CUST-001"},
+          "order_date": {"S": "20261130090000"},
+          "order_day": {"S": "20261130"},
+          "amount": {"N": "1000"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "order_id": {"S": "ORD-002"},
+          "customer_id": {"S": "CUST-001"},
+          "order_date": {"S": "20261201090000"},
+          "order_day": {"S": "20261201"},
+          "amount": {"N": "2000"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "order_id": {"S": "ORD-003"},
+          "customer_id": {"S": "CUST-002"},
+          "order_date": {"S": "20261201100000"},
+          "order_day": {"S": "20261201"},
+          "amount": {"N": "3000"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "order_id": {"S": "ORD-004"},
+          "customer_id": {"S": "CUST-001"},
+          "order_date": {"S": "20261201150000"},
+          "order_day": {"S": "20261201"},
+          "amount": {"N": "4000"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "order_id": {"S": "ORD-005"},
+          "customer_id": {"S": "CUST-002"},
+          "order_date": {"S": "20261202120000"},
+          "order_day": {"S": "20261202"},
+          "amount": {"N": "5000"}
+        }
+      }
+    }
+  ]
+}
